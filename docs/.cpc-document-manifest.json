@@ -1,14 +1,14 @@
 {
   "files": [
     ".nojekyll",
-    "cpc-python-compiler.ico",
+    "cpc_python_compiler.ico",
     "favicon.ico",
     "index.html",
     "index.webp",
-    "lifes-numbers.webp",
+    "lifes_numbers.webp",
     "logo.png",
-    "the-undiscovered-language-of-life-brochure.html",
+    "the_undiscovered_language_of_life_brochure.html",
     "thumbs.db",
-    "images/life-collage.webp"
+    "images/life_collage.webp"
   ]
 }
